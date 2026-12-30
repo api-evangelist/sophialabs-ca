@@ -64,29 +64,134 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-SophiaLabs provides an open‑source, Apache‑2.0 licensed platform called Nomos that offers deterministic AST guardrails, hermetic worktrees, and a multi‑gate execution substrate for AI‑enhanced coding. The platform includes a 7‑law framework, 58 security gates, and tooling for developers to enforce code safety at scale. It integrates with Git, supports multi‑language projects, and offers both free community and paid enterprise editions.
+SophiaLabs is the R&D laboratory of Gantlett Systems Inc. (Canada) that builds Nomos, an open-core, Apache-2.0 licensed deterministic guardrail layer for AI-assisted software development. Nomos uses compiled Go hooks, polyglot AST verification gates, hermetic Git worktrees and a phase state machine to hold coding agents accountable before changes reach Git, and ships a CLI, an MCP server and a read-only Software Physics / AST X-Ray API. A free open-source CLI is offered alongside paid Pro, Squad and Org editions.
 
-**Areas:** Company
+**Areas:** Company · AI Coding · Developer Tools · Guardrails · Static Analysis · Open Source · MCP · Git
 
 ## SophiaLabs on APIs.io
 
 Everything profiled for SophiaLabs is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/sophialabs-ca/](https://apis.io/providers/sophialabs-ca/)** — or go straight to one of the APIs or properties below.
 
-### APIs (1)
+### APIs (4)
 
-- X-Ray API — Read‑only Software Physics & AST X‑Ray API
+- [SophiaLabs A2a API](https://apis.io/apis/sophialabs-ca/sophialabs-ca-a2a-api/) — The A2a API from SophiaLabs, for a2a.
+- [SophiaLabs Docs API](https://apis.io/apis/sophialabs-ca/sophialabs-ca-docs-api/) — The Docs API from SophiaLabs, for docs.
+- [SophiaLabs MCP API](https://apis.io/apis/sophialabs-ca/sophialabs-ca-mcp-api/) — The Mcp API from SophiaLabs, for mcp.
+- [SophiaLabs Xray API](https://apis.io/apis/sophialabs-ca/sophialabs-ca-xray-api/) — The Xray API from SophiaLabs, for xray.
 
-_These APIs get their own pages on APIs.io at the next catalog build, and this README is re-rendered with links when they do._
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [SophiaLabs Agentic Access](https://apis.io/agentic-access/sophialabs-ca/sophialabs-ca-agentic-access/)
+
+#### Overlays (1)
+
+OpenAPI overlays, including conversational phrasing for each operation.
+
+- [SophiaLabs Openapi Overlay](https://apis.io/overlays/sophialabs-ca/sophialabs-ca-openapi-overlay/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [SophiaLabs API Rules](https://apis.io/rules/sophialabs-ca/sophialabs-ca-rules/)
+
+#### Security (3)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [SophiaLabs Authentication](https://apis.io/security/sophialabs-ca/sophialabs-ca-authentication/)
+- [SophiaLabs Domain Security](https://apis.io/security/sophialabs-ca/sophialabs-ca-domain-security/)
+- [SophiaLabs Vulnerability Disclosure](https://apis.io/security/sophialabs-ca/sophialabs-ca-vulnerability-disclosure/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [SophiaLabs Plans Pricing](https://apis.io/plans/sophialabs-ca/sophialabs-ca-plans-pricing/)
+
+#### Rate limits (1)
+
+Published request limits.
+
+- [SophiaLabs Rate Limits](https://apis.io/rate-limits/sophialabs-ca/sophialabs-ca-rate-limits/)
 
 ## Where to find this API
 
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
 - [Website](https://sophialabs.ca/)
+- [Documentation](https://sophialabs.ca/docs/introduction)
+- [Getting started](https://sophialabs.ca/docs/introduction)
+- [Pricing](https://sophialabs.ca/editions)
+- [Changelog](https://sophialabs.ca/changelog)
+- [Blog](https://sophialabs.ca/dispatches)
+- [Security](https://github.com/mgantlett/nomos/blob/main/SECURITY.md)
+- [Trust centre](https://sophialabs.ca/trust)
+- [Privacy policy](https://sophialabs.ca/privacy)
+- [GitHub](https://github.com/mgantlett)
 
 ## API Evangelist rating
 
-Not yet rated. See [apis.io/providers/sophialabs-ca/](https://apis.io/providers/sophialabs-ca/).
+**Kin Score 53.4** — developing · rubric 0.45.0 · scored 2026-12-30
+
+| Facet | Score |
+|---|---|
+| Discoverability | 81.7 |
+| Contract quality | 40.9 |
+| Contract governance | 65.5 |
+| Operational transparency | 28.6 |
+| Developer ergonomics | 57.4 |
+| Access clarity | 46.4 |
+
+**Agent readiness 44.9** — agent-ready (gated down from agent-native)
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | unknown |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | served (partial credit) |
+| Idempotency | — |
+| Error Semantics | — |
+| OpenAPI Examples | partial |
+| Rate Limit Signal | documented (partial credit) |
+| Event Surface Described | — |
+| Agent Skills | documented (partial credit) |
+| Well Known Catalog | yes |
+| Consent Identity | signal |
+| Agent Card | flavored (partial credit) |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | documented (partial credit) |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | yes |
+| Unattended Agent Grants | na |
+| Oss Agent Tooling | na |
+| Cli | three_quarters (partial credit) |
+| Oss License Coverage | na |
+| Usage API | na |
+| MCP Registry Listing | na |
+| Model Metadata | na |
+| Per Operation Cost Declared | na |
+| Ratelimit Headers Declared | na |
+| Billing Self Service API | na |
+
+**Regulatory alignment 33.0** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/sophialabs-ca/](https://apis.io/providers/sophialabs-ca/).
 
 ## How this profile is made
 
